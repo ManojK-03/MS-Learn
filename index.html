@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d1b">
+<title>Microsoft Learn Student Community</title>
+<meta name="description" content="A student technology community for Microsoft Learn, DSA, internships, open source and hackathons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#top"><span class="brand-mark">ML</span><span>MS Learn <span class="gradient-text">Community</span></span></a>
+<nav class="navlinks" id="navlinks"><a href="#program">Program</a><a href="#offers">What we offer</a><a href="#roadmap">Roadmap</a><a href="#join">Register</a></nav>
+<div class="nav-actions"><button class="theme-btn" id="themeToggle" aria-label="Switch theme" title="Switch theme">☼</button><a class="btn primary" href="#join">Join community ↗</a><button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button></div>
+</div></header>
+<main>
+<header class="hero" id="top"><div class="wrap hero-grid">
+<div><span class="eyebrow">A focused student tech community · 40 seats</span>
+<h1>Build skills.<br>Earn credentials.<br><span class="gradient-text">Create your future.</span></h1>
+<p class="lead">Go beyond academics with a community built around Microsoft Learn, DSA, internships, open-source development and hackathons. Learn with purpose. Build with people.</p>
+<div class="hero-actions"><a class="btn primary" href="#join">Apply to join <span>↗</span></a><a class="btn" href="#program">Explore the program</a></div>
+<div class="chips"><span class="chip">Microsoft Learn</span><span class="chip">Internship prep</span><span class="chip">DSA & problem solving</span><span class="chip">GSoC & open source</span><span class="chip">Hackathons</span></div></div>
+<aside class="hero-panel"><div class="panel-top"><span>COMMUNITY INTAKE</span><span class="panel-icon">40</span></div><div class="panel-number"><span id="heroCount">—</span><span> / 40 students</span></div><div class="panel-caption">A small cohort. A bigger learning journey.</div><div class="mini-track"><span id="heroFill"></span></div><div class="panel-foot"><span><strong id="heroRemaining">—</strong> seats remaining</span><span id="heroStatus">Checking availability</span></div></aside>
+</div></header>
+
+<section id="program" class="reveal"><div class="wrap"><div class="section-head"><h2>The <span class="gradient-text">Microsoft Learn</span> program</h2><p class="lead">Structured, hands-on learning with peer support — so you don't just collect badges, you build real skills.</p></div>
+<div class="two-col"><article class="card"><div class="card-icon">01</div><h3>What you'll learn</h3><ul class="check-list"><li>Microsoft Learn paths and guided modules</li><li>Cloud computing and Azure fundamentals</li><li>AI and generative AI learning opportunities</li><li>Hands-on practical exercises</li><li>Guidance for relevant certification exams</li></ul></article>
+<article class="card"><div class="card-icon">02</div><h3>What you'll gain</h3><ul class="check-list"><li>Industry-relevant technical foundations</li><li>Microsoft Learn achievements and certification pathways</li><li>A stronger resume and LinkedIn profile</li><li>Practical knowledge through guided learning</li><li>A foundation for future opportunities</li></ul></article></div>
+<div class="note"><strong>Good to know:</strong> Microsoft Learn modules and achievements are free. Formal Microsoft certification exams are separate proctored exams and may have their own fees and requirements.</div>
+</div></section>
+
+<section id="offers" class="reveal"><div class="wrap"><div class="section-head"><h2>What this community <span class="gradient-text">offers</span></h2><p class="lead">A practical ecosystem to learn, collaborate and move closer to your goals.</p></div>
+<div class="cards">
+<article class="card"><div class="card-icon">01</div><h3>Microsoft Learn & certifications</h3><p>Explore Microsoft technologies, Azure, AI and cloud computing through structured learning and certification preparation.</p></article>
+<article class="card"><div class="card-icon">02</div><h3>Internship preparation</h3><p>Get guidance on applications, resume building, LinkedIn, interviews and Microsoft internship preparation.</p></article>
+<article class="card"><div class="card-icon">03</div><h3>DSA & competitive programming</h3><p>Build problem-solving habits through regular DSA practice, coding challenges and interview-oriented questions.</p></article>
+<article class="card"><div class="card-icon">04</div><h3>GSoC & open source</h3><p>Learn Git and GitHub, explore open-source projects and understand contribution workflows.</p></article>
+<article class="card"><div class="card-icon">05</div><h3>Hackathons & competitions</h3><p>Find opportunities, form teams, build solutions and grow your project portfolio.</p></article>
+<article class="card"><div class="card-icon">06</div><h3>Community & networking</h3><p>Learn from peers, collaborate on projects, share ideas and grow through technical discussions.</p></article>
+</div></div></section>
+
+<section class="reveal"><div class="wrap"><div class="section-head"><h2>More than a group. <span class="gradient-text">A community that builds.</span></h2></div>
+<div class="two-col"><article class="card"><ul class="check-list"><li>Learn together and grow together</li><li>Follow structured learning roadmaps</li><li>Get guidance from fellow developers</li><li>Build practical projects</li></ul></article><article class="card"><ul class="check-list"><li>Improve problem-solving abilities</li><li>Explore internship and career opportunities</li><li>Participate in technical competitions</li><li>Build a strong developer portfolio</li></ul></article></div></div></section>
+
+<section class="reveal"><div class="wrap"><div class="community-band"><span class="eyebrow">Limited first cohort</span><h2 style="margin-top:20px">40 students. One community.<br><span class="gradient-text">Endless possibilities.</span></h2><p class="lead">The initial cohort is limited to 40 dedicated students to encourage focused learning, active participation and meaningful collaboration.</p>
+<div class="stats"><div class="stat"><strong>40</strong><span>Maximum capacity</span></div><div class="stat"><strong id="registered">—</strong><span>Registered</span></div><div class="stat"><strong id="remaining">—</strong><span>Seats remaining</span></div><div class="stat"><strong id="status" class="status-open">—</strong><span>Registration status</span></div></div>
+<div class="progress"><div id="progressFill"></div></div><a class="btn primary" href="#join">Secure your spot ↗</a></div></div></section>
+
+<section id="roadmap" class="reveal"><div class="wrap"><div class="section-head"><h2>Your learning <span class="gradient-text">roadmap</span></h2><p class="lead">A gradual path from getting started to building a career-ready portfolio.</p></div>
+<div class="roadmap">
+<article class="card phase"><small>PHASE 01</small><h3>Getting started</h3><ul><li>Community onboarding</li><li>Microsoft Learn setup</li><li>Explore technology pathways</li></ul></article>
+<article class="card phase"><small>PHASE 02</small><h3>Skill development</h3><ul><li>Microsoft Learn modules</li><li>Programming fundamentals</li><li>DSA basics</li><li>Git and GitHub</li></ul></article>
+<article class="card phase"><small>PHASE 03</small><h3>Practical experience</h3><ul><li>Advanced DSA practice</li><li>Hands-on projects</li><li>Open-source contributions</li><li>Hackathons</li></ul></article>
+<article class="card phase"><small>PHASE 04</small><h3>Career preparation</h3><ul><li>Internship applications</li><li>Resume and portfolio</li><li>GSoC preparation</li><li>Interview preparation</li></ul></article>
+</div></div></section>
+
+<section id="join" class="reveal"><div class="wrap"><div class="section-head"><h2>Register & <span class="gradient-text">join us</span></h2><p class="lead">Share a few details to apply for one of the 40 cohort seats.</p></div>
+<div class="form-shell"><aside class="form-aside"><div class="card-icon">✦</div><h3>Start building your future.</h3><p>Use an active email address you can access. Your registration is subject to seat availability.</p><ul class="check-list"><li>One registration per email</li><li>All fields are required</li><li>Any valid email address is accepted</li><li>Join the community group after registering</li></ul><a class="btn" style="margin-top:20px" id="communityLink" href="https://chat.whatsapp.com/Dzw7nPPaoK12gB8tPlP4Ul" target="_blank" rel="noopener">Open community link ↗</a></aside>
+<div class="card"><form id="registrationForm" novalidate><div class="form-grid">
+<div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" placeholder="Your full name" required><span class="error" data-error="name"></span></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="error" data-error="email"></span></div>
+<div class="field"><label for="college">College</label><input id="college" name="college" placeholder="College / institution" required><span class="error" data-error="college"></span></div>
+<div class="field"><label for="year">Year of study</label><input id="year" name="year" placeholder="e.g. 1st year" required><span class="error" data-error="year"></span></div>
+<div class="field"><label for="branch">Branch / department</label><input id="branch" name="branch" placeholder="e.g. CSE, ECE, EEE" required><span class="error" data-error="branch"></span></div>
+<div class="field"><label for="interests">Technical interests</label><input id="interests" name="interests" placeholder="Azure, AI, web, DSA..." required><span class="error" data-error="interests"></span></div>
+<div class="field full"><div class="form-actions"><button class="btn primary" id="submitBtn" type="submit">Submit registration ↗</button><span style="font-size:11px;color:var(--muted)">Capacity: 40 students</span></div></div>
+</div></form><div class="message" id="formMessage" role="status" aria-live="polite"></div></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footer-grid">
+<div><a class="brand" href="#top"><span class="brand-mark">ML</span><span>MS Learn <span class="gradient-text">Community</span></span></a><p>A student-led tech community for learning, building and growing together.</p></div>
+<div><div class="footer-title">Explore</div><a href="https://learn.microsoft.com/training/" target="_blank" rel="noopener">Microsoft Learn</a><a href="https://summerofcode.withgoogle.com/" target="_blank" rel="noopener">Google Summer of Code</a></div>
+<div><div class="footer-title">Connect</div><a href="mailto:nsaukarm@gmail.com">nsaukarm@gmail.com</a><a href="https://www.linkedin.com/in/nishanth-saukar-m-433143420" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/nishanthsaukar" target="_blank" rel="noopener">GitHub</a><a id="footerCommunity" href="https://chat.whatsapp.com/Dzw7nPPaoK12gB8tPlP4Ul" target="_blank" rel="noopener">Community group</a></div>
+</div><p class="copyright">Done by Manoj K and Nishanth Saukar M · Your degree is just the beginning.</p></div></footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
